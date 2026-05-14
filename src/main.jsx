@@ -1,0 +1,6 @@
+import React, {useMemo, useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import './style.css';
+
+function App(){const services=['S3 para hospedar arquivos estáticos','CloudFront para CDN e performance','Route 53 para domínio personalizado','IAM para permissões seguras','CloudWatch para monitoramento'];return <><div className="nav"><strong>AWS Deploy Guide</strong></div><main className="container grid"><section className="card"><h1>Landing page para deploy na AWS</h1><p className="muted">Projeto front-end preparado para ser hospedado em S3 + CloudFront, mostrando conhecimento de cloud no portfólio.</p><button className="btn" onClick={()=>alert('Pronto para npm run build e deploy!')}>Ver estratégia</button></section><section className="grid cols" style={{gridTemplateColumns:'repeat(3,1fr)'}}>{services.map((s,i)=><div className="card" key={s}><span className="badge">AWS 0{i+1}</span><h3>{s}</h3><p className="muted">Diferencial para demonstrar visão além do front-end.</p></div>)}</section><section className="card"><h2>Checklist de deploy</h2><ol><li>Rodar <b>npm run build</b></li><li>Criar bucket S3 para site estático</li><li>Enviar pasta <b>dist</b></li><li>Configurar CloudFront</li><li>Publicar link no README e LinkedIn</li></ol></section></main></>}
+createRoot(document.getElementById('root')).render(<App/>);
