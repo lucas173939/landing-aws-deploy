@@ -14,22 +14,3 @@ Landing page moderna para demonstrar deploy de front-end em AWS S3/CloudFront, i
 npm install
 npm run dev
 ```
-
-## Como subir no GitHub
-```bash
-git init
-git add .
-git commit -m "feat: projeto landing page com deploy aws"
-git branch -M main
-git remote add origin URL_DO_SEU_REPOSITORIO
-git push -u origin main
-```
-
-## Deploy sugerido
-Vercel ou Netlify.
-
-## Diferenciais para recrutadores
-- Interface responsiva
-- Código organizado
-- Fluxo real de usuário
-- README profissional
